@@ -93,7 +93,7 @@ if not st.session_state.game_started:
         start_game()
         st.rerun()
 
-    st.image("images/start_screen.png", width=800)
+    st.image("screenshots/start_screen.png", width=800)
 
 else:
     add_card_button_style()
