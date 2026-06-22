@@ -6,9 +6,9 @@ Streamlit으로 만든 간단한 카드 뒤집기 게임입니다. 제한 시간
 
 ## 스크린샷
 
-![Start Screen](screenshots/start.png)
+![Start Screen](screenshots/screenshot1.png)
 
-![Game Screen](screenshots/game.png)
+![Game Screen](screenshots/screenshot2.png)
 
 ## 실행 방법
 
