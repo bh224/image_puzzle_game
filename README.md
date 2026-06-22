@@ -4,6 +4,12 @@ Streamlit으로 만든 간단한 카드 뒤집기 게임입니다. 제한 시간
 
 웹브라우저에서 동작하며 Network 접속 가능합니다.
 
+## 스크린샷
+
+![Start Screen](screenshots/start.png)
+
+![Game Screen](screenshots/game.png)
+
 ## 실행 방법
 
 필요한 패키지를 설치합니다.
